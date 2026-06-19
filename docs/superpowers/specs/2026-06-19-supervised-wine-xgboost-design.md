@@ -13,7 +13,7 @@ El notebook estará escrito en español, combinará explicaciones Markdown con c
 ## Flujo de datos
 
 1. Cargar Wine desde UCI mediante `fetch_ucirepo(id=109)`.
-2. Separar las características químicas de la etiqueta `Cultivar`.
+2. Separar las características químicas de la etiqueta `class`, que identifica el cultivar.
 3. Comprobar dimensiones, tipos, valores ausentes y distribución de las tres clases.
 4. Convertir las etiquetas a los índices `0`, `1` y `2` requeridos por el objetivo multiclase de XGBoost, conservando un mapeo legible a las clases originales.
 5. Dividir los datos en entrenamiento y prueba con estratificación y una semilla fija.

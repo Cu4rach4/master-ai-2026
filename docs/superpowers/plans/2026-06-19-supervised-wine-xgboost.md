@@ -80,8 +80,8 @@ wine = fetch_ucirepo(id=109)
 X = wine.data.features.copy()
 y_original = wine.data.targets.squeeze().copy()
 
-if y_original.name != 'Cultivar':
-    raise ValueError(f"Se esperaba la etiqueta 'Cultivar', se obtuvo {y_original.name!r}")
+if y_original.name != 'class':
+    raise ValueError(f"Se esperaba la etiqueta 'class', se obtuvo {y_original.name!r}")
 if y_original.nunique() != 3:
     raise ValueError(f'Se esperaban 3 clases, se encontraron {y_original.nunique()}')
 if not all(pd.api.types.is_numeric_dtype(X[column]) for column in X.columns):
@@ -302,4 +302,3 @@ git commit -m "fix: validate supervised Wine notebook execution"
 ```
 
 Omitir este commit si no hubo cambios reales tras la ejecución.
-
